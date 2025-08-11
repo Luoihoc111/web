@@ -1,3 +1,4 @@
+package Loginform;
 import javax.swing.*;
 import java.awt.*;
 import java.awt.event.ActionEvent;
@@ -24,7 +25,7 @@ public class LoginForm extends JFrame {
     private void initializeUserDatabase() {
         userDatabase = new HashMap<>();
         // Dữ liệu mẫu
-        userDatabase.put("director", new UserAccount("director", "123456", "Giám đốc", "Nguyễn Văn A"));
+        userDatabase.put("director", new UserAccount("director", "123456", "Giam doc", "Nguyễn Văn A"));
         userDatabase.put("manager1", new UserAccount("manager1", "123456", "Trưởng phòng", "Trần Thị B"));
         userDatabase.put("deputy1", new UserAccount("deputy1", "123456", "Phó phòng", "Lê Văn C"));
         userDatabase.put("employee1", new UserAccount("employee1", "123456", "Nhân viên", "Phạm Thị D"));
