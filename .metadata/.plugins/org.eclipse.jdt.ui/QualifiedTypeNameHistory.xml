@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<qualifiedTypeNameHistroy>
+    <fullyQualifiedTypeName name="org.springframework.web.bind.annotation.RequestMethod"/>
+    <fullyQualifiedTypeName name="com.javaweb.Beans.ErrorResponseDTO"/>
+    <fullyQualifiedTypeName name="customexception.FieldRequiredException"/>
+    <fullyQualifiedTypeName name="com.javaweb.service.BuildingService"/>
+    <fullyQualifiedTypeName name="java.util.Map.Entry"/>
+    <fullyQualifiedTypeName name="com.javaweb.Utils.StringUtil"/>
+    <fullyQualifiedTypeName name="java.sql.SQLException"/>
+    <fullyQualifiedTypeName name="com.javaweb.Utils.ConnectionJDBCUtil"/>
+    <fullyQualifiedTypeName name="java.util.stream.Collectors"/>
+    <fullyQualifiedTypeName name="com.javaweb.builder.BuildingSearchBuilder.Builder"/>
+    <fullyQualifiedTypeName name="com.javaweb.Utils.MapUtil"/>
+    <fullyQualifiedTypeName name="java.lang.System"/>
+</qualifiedTypeNameHistroy>

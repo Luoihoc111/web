@@ -1,0 +1,16 @@
+package com.javaweb.repository.imp;
+
+import java.util.List;
+
+import com.javaweb.repository.RentAreaRepository;
+import com.javaweb.repository.entity.RentAreaEntity;
+
+public class RentAreaRepositoryImpl implements RentAreaRepository {
+
+	@Override
+	public List<RentAreaEntity> getValueByBuildingId(Long id) {
+		String sql =  "Select * from rentarea where rentarea.buildingid ="+ id;
+		return null;
+	}
+
+}

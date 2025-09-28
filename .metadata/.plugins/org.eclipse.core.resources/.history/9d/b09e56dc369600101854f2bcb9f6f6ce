@@ -1,0 +1,7 @@
+package com.javaweb.repository.entity;
+
+import java.awt.List;
+
+public interface RentAreaRepository {
+       List<String> getValueByBuildingId(Long id);
+}

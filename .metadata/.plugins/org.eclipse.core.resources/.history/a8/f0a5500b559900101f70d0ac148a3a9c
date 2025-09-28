@@ -1,0 +1,15 @@
+package com.javaweb.converter;
+
+import java.util.List;
+import java.util.Map;
+
+import com.javaweb.Utils.MapUtil;
+import com.javaweb.builder.BuildingSearchBuilder;
+
+public class BuildingSearchBuilderConverter {
+	public BuildingSearchBuilder toBuildingSearchBuilderConverte(Map<String,Object> params,List<String> typeCode) {
+		BuildingSearchBuilder buildingSearchBuilder = new BuildingSearchBuilder.Builder()
+				                                                               .setName(MapUtil.getObject(params, "name", String.class));
+		                                                                       .build();
+	} 
+}
