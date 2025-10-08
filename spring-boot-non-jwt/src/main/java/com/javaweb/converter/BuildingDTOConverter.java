@@ -17,18 +17,14 @@ import com.javaweb.repository.entity.RentAreaEntity;
 @Service
 @Component
 public class BuildingDTOConverter {
-	@Autowired 
-	private DistrictRepository districtRepository;
-	@Autowired 
-	private RentAreaRepository rentAreaRepository;
+
 	@Autowired
 	private ModelMapper modelMapper;
 	public BuildingDTO toBuildingDTO(BuildingEntity item) {
 		BuildingDTO building = modelMapper.map(item,BuildingDTO.class);
 		building.setName(item.getName());
-	    DistrictEntity districtEntity = districtRepository.findNameById(item.getId());
-	    building.setAddress(item.getStreet()+","+item.getWard()+","+districtEntity.getName());
-		List<RentAreaEntity> rentAreas = rentAreaRepository.getValueByBuildingId(item.getId());
+	    building.setAddress(item.getStreet()+","+item.getWard()+","+item.getDistrict().getName());
+		List<RentAreaEntity> rentAreas = item.getItems();
 		String arearesult = rentAreas.stream().map(id1 -> id1.getValue().toString()).collect(Collectors.joining(","));
 		building.setRentarea(arearesult);
 	    return building;

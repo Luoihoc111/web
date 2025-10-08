@@ -1,0 +1,9 @@
+package com.javaweb.repository.imp;
+
+import org.springframework.stereotype.Repository;
+
+import com.javaweb.repository.BuildingRepository;
+@Repository
+public class BuildingRepositoryImpl implements BuildingRepository {
+
+}

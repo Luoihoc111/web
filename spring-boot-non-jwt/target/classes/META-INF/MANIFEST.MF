@@ -1,10 +1,6 @@
 Manifest-Version: 1.0
-Built-By: ADMIN
-Build-Jdk: 21.0.8
-Implementation-Title: spring-boot-non-jwt
+Build-Jdk-Spec: 21
+Implementation-Title: spring-boot-2x-jpa-javax
 Implementation-Version: 0.0.1-SNAPSHOT
-Implementation-Vendor-Id: com.java
-Implementation-URL: https://projects.spring.io/spring-boot/#/spring-boot
- -starter-parent/spring-boot-non-jwt
 Created-By: Maven Integration for Eclipse
 
